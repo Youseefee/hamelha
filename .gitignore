@@ -1,0 +1,18 @@
+# Build outputs & tool caches
+**/build/
+**/.dart_tool/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/.packages
+**/android/.gradle/
+**/android/local.properties
+*.iml
+.idea/
+.vscode/
+
+# Signing secrets & APK binaries (published via GitHub Releases)
+**/*.jks
+**/*.keystore
+**/android/key.properties
+*.apk
+*.aab

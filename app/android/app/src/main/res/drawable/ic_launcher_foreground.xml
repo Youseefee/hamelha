@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 3D Hard Offset Black Shadow Frame -->
+    <path
+        android:pathData="M31,26 H81 A12,12 0 0,1 93,38 V84 A12,12 0 0,1 81,96 H31 A12,12 0 0,1 19,84 V38 A12,12 0 0,1 31,26 Z"
+        android:fillColor="#FF0A0A0A" />
+    <!-- Yellow Rounded Square with Thick Black Border -->
+    <path
+        android:pathData="M27,21 H77 A11,11 0 0,1 88,32 V78 A11,11 0 0,1 77,89 H27 A11,11 0 0,1 16,78 V32 A11,11 0 0,1 27,21 Z"
+        android:fillColor="#FFFFF500"
+        android:strokeColor="#FF0A0A0A"
+        android:strokeWidth="5.5" />
+    <!-- Bold Rounded Black Downward Arrow Shaft -->
+    <path
+        android:pathData="M52,38 L52,69"
+        android:strokeColor="#FF0A0A0A"
+        android:strokeWidth="7"
+        android:strokeLineCap="round" />
+    <!-- Bold Rounded Black Downward Arrow Head -->
+    <path
+        android:pathData="M37,56 L52,71 L67,56"
+        android:fillColor="#00000000"
+        android:strokeColor="#FF0A0A0A"
+        android:strokeWidth="7"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>
